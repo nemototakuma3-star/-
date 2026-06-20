@@ -1,0 +1,14 @@
+# 認証情報・トークン（絶対にコミットしない）
+credentials.json
+token.json
+
+# 進捗・キャプチャ画像
+state.json
+captures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
